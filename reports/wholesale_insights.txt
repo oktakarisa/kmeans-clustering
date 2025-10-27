@@ -1,0 +1,80 @@
+
+Based on the K-means clustering analysis of wholesale customer data, here are the 
+key findings and recommendations:
+
+
+================================================================================
+CLUSTER 0: FRESH-FOCUSED CUSTOMERS
+================================================================================
+Size: 399 customers (90.7% of total)
+
+Top spending categories:
+  1. Fresh: €12010 (avg per year)
+  2. Grocery: €5725 (avg per year)
+  3. Milk: €4230 (avg per year)
+
+Customer type composition:
+  - HoReCa (Hotels/Restaurants/Cafes): 74.2%
+  - Retail: 25.8%
+
+ANALYSIS: Strategic Recommendations:
+  • Focus on freshness and fast delivery for perishable goods
+  • Offer flexible order quantities to minimize waste
+  • Promote seasonal fresh products
+
+
+================================================================================
+CLUSTER 1: GROCERY/RETAIL-ORIENTED CUSTOMERS
+================================================================================
+Size: 41 customers (9.3% of total)
+
+Top spending categories:
+  1. Grocery: €29620 (avg per year)
+  2. Milk: €21042 (avg per year)
+  3. Detergents_Paper: €13639 (avg per year)
+
+Customer type composition:
+  - HoReCa (Hotels/Restaurants/Cafes): 4.9%
+  - Retail: 95.1%
+
+ANALYSIS: Strategic Recommendations:
+  • Provide bulk discounts on grocery and dairy products
+  • Offer longer-term contracts for stable supply
+  • Cross-sell related products (Detergents with Grocery items)
+  • Highlight frozen food offerings and storage solutions
+  • Provide cold chain logistics information
+
+
+================================================================================
+OVERALL RECOMMENDATIONS:
+================================================================================
+
+1. PERSONALIZED MARKETING:
+   - Design targeted marketing campaigns for each cluster
+   - Tailor product catalogs based on cluster purchasing patterns
+   - Send cluster-specific promotions and discounts
+
+2. INVENTORY MANAGEMENT:
+   - Optimize inventory based on cluster size and purchasing patterns
+   - Predict demand more accurately by cluster
+   - Reduce waste for perishable items
+
+3. PRICING STRATEGY:
+   - Develop cluster-specific pricing and discount strategies
+   - Bundle products based on cluster preferences
+   - Offer loyalty programs tailored to each segment
+
+4. SALES APPROACH:
+   - Train sales team on cluster characteristics
+   - Prioritize high-value clusters for account management
+   - Develop cluster-specific sales pitches
+
+5. NEW PRODUCT INTRODUCTION:
+   - Test new products with specific clusters first
+   - Predict adoption rates based on cluster characteristics
+   - Customize product offerings by cluster needs
+
+6. CUSTOMER RETENTION:
+   - Monitor cluster migration patterns
+   - Identify at-risk customers within clusters
+   - Develop retention strategies specific to each cluster's needs
